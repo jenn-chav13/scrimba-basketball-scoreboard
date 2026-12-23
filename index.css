@@ -1,0 +1,85 @@
+:root {
+    --clr-dark-blue: #1B244A;
+    --clr-white: #EEEEEE;
+    --clr-black: #080001;
+    --clr-red: #F94F6D;
+    --clr-lavender: #9AABD8;
+    
+    --ff-verdana: 'Verdana', sans-serif;
+    --ff-timer: 'Cursed Timer ULiL', sans-serif;
+    
+    --fs-score: 90px;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--ff-verdana);
+    color: var(--clr-white);
+    background-color: var(--clr-dark-blue);
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 16px 8px;
+    min-height: 100dvh;
+}
+
+
+.score-number, .score-buttons {
+    font-family: var(--ff-timer);
+}
+
+.score-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.score-card h3 {
+    font-size: 40px;
+    margin: 0;
+}
+
+.score-number {
+    font-size: var(--fs-score);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--clr-red);
+    background-color: var(--clr-black);
+    min-width: 155px;
+    max-height: 120px;
+    min-height: 90px;
+    line-height: 1;
+    padding-block: 0.34em 0.2em;
+}
+
+.score-buttons {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.score-buttons button {
+    font-family: inherit;
+    background: none;
+    border: 2px solid var(--clr-lavender);
+    color: var(--clr-lavender);
+    border-radius: 5px;
+    padding-top: 0.14em;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 45px;
+    min-height: 45px;
+    line-height: 1;
+    cursor: pointer;
+}
